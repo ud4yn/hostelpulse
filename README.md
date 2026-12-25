@@ -2,9 +2,9 @@
 
 ### Turning Hostel Complaints into Actionable Campus Intelligence
 
-\<p align="center">   \<strong>A smarter campus. A better tomorrow.\</strong> \</p>
+**A smarter campus. A better tomorrow.**
 
-\<p align="center">   \<a href="[https://hostelpulse-delta.vercel.app/](https://hostelpulse-delta.vercel.app/)">🚀 Live Demo\</a> ·   \<a href="[https://github.com/ud4yn/hostelpulse](https://github.com/ud4yn/hostelpulse)">💻 GitHub Repository\</a> \</p>
+[🚀 Live Demo](https://hostelpulse-delta.vercel.app/) · [💻 GitHub Repository](https://github.com/ud4yn/hostelpulse)
 
 ---
 
@@ -29,17 +29,17 @@ It combines student-friendly complaint reporting with an administrative dashboar
 
 ### 🛠️ Administrative Dashboard
 
-- **Centralized Management:** View and manage reported complaints.
+- **Centralized Management:** View and manage submitted complaints.
 - **Status Tracking:** Update complaint status and maintain status history.
 - **Department Assignment:** Route issues to relevant departments.
-- **Administrative Notes:** Record additional information for issue management.
+- **Administrative Notes:** Record additional information.
 - **Search & Filtering:** Find reports using relevant filters.
 
 ### 🧠 Local Intelligence Engine
 
 - **Automatic Classification:** Extract likely complaint categories from descriptions.
 - **Priority Suggestions:** Recommend preliminary urgency levels.
-- **Department Routing:** Suggest the department responsible for an issue.
+- **Department Routing:** Suggest the responsible department.
 - **Action Plans:** Generate preliminary recommended actions.
 - **Duplicate Detection:** Identify potentially similar complaints using text similarity.
 - **Recurring Issue Intelligence:** Highlight repeated problems and location-based patterns.
@@ -53,52 +53,35 @@ It combines student-friendly complaint reporting with an administrative dashboar
 
 ## 🖥️ Live Demo
 
-**Try HOSTELPULSE:**
-[https://hostelpulse-delta.vercel.app/](https://hostelpulse-delta.vercel.app/)
+**Explore HOSTELPULSE:**  
+https://hostelpulse-delta.vercel.app/
 
-Explore the student reporting experience and administrative dashboard.
+Try the student reporting experience and administrative dashboard.
 
-> Note: This is a browser-based prototype. Data is stored locally using LocalStorage, so reports are not automatically shared between different users or devices.
+> **Note:** This is a browser-based prototype. Data is stored locally using LocalStorage, so reports are not automatically shared between different users or devices.
 
 ## 🏗️ How It Works
 
-```text
-Student submits a complaint
-          |
-          v
-Local text-analysis engine
-          |
-          v
-Category and priority suggestions
-          |
-          v
-Department and action recommendations
-          |
-          v
-Similarity and duplicate checks
-          |
-          v
-Administrative dashboard
-          |
-          v
-Review, assignment and status tracking
-          |
-          v
-Campus issue insights
-```
+1. A student submits a complaint.
+2. The local text-analysis engine processes the description.
+3. The system suggests a category and priority.
+4. A department and preliminary action plan are recommended.
+5. Similarity checks identify potentially related complaints.
+6. Administrators review, assign, and track reported issues.
+7. Dashboard insights help identify recurring campus problems.
 
 ## ⚙️ Technology Stack
 
-| Technology   | Purpose                        |
-| ------------ | ------------------------------ |
-| React        | Component-based user interface |
-| JavaScript   | Application logic              |
-| Vite         | Development and build tooling  |
-| CSS          | Responsive styling             |
-| Lucide React | Interface icons                |
-| LocalStorage | Browser-side data persistence  |
-| Git & GitHub | Version control                |
-| Vercel       | Deployment                     |
+| Technology | Purpose |
+|:--|:--|
+| React | Component-based user interface |
+| JavaScript | Application logic |
+| Vite | Development and build tooling |
+| CSS | Responsive styling |
+| Lucide React | Interface icons |
+| LocalStorage | Browser-side data persistence |
+| Git & GitHub | Version control |
+| Vercel | Deployment |
 
 ## 🧠 Intelligence Without Paid APIs
 
@@ -150,19 +133,17 @@ npm run dev
 
 Visit the local URL displayed in your terminal, usually:
 
-```text
-http://localhost:5173
-```
+`http://localhost:5173`
 
 ### Production Build
 
-To create an optimized production build:
+Create an optimized production build:
 
 ```bash
 npm run build
 ```
 
-To preview the production build:
+Preview the production build:
 
 ```bash
 npm run preview
@@ -180,7 +161,7 @@ Our future roadmap includes:
 - **Image-Based Reporting:** Allow students to attach photographs as supporting evidence.
 - **Department Workflows:** Introduce dedicated department accounts and responsibility tracking.
 - **Campus-Wide Analytics:** Identify long-term maintenance patterns and recurring problems.
-- **Mobile Experience:** Make reporting even more accessible through a mobile-first application.
+- **Mobile Experience:** Make reporting more accessible through a mobile-first application.
 
 ## ⚠️ Limitations & Responsible Use
 
@@ -202,6 +183,6 @@ HOSTELPULSE was developed as a hackathon project to explore how technology can i
 
 **Because every complaint deserves to be heard, tracked, and acted upon.**
 
-\<p align="center">
-&#x20; \<strong>HOSTELPULSE — A Smarter Campus, A Better Tomorrow.\</strong>
-\</p>
+---
+
+### HOSTELPULSE — A Smarter Campus, A Better Tomorrow.**
