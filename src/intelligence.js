@@ -60,7 +60,8 @@ export function findDuplicates(reports, input) {
     const union = new Set([...a, ...b]).size;
     const jaccard = union ? intersection / union : 0;
     const sameCategory = r.category === input.category;
-    const sameLocation = location && normalize(r.locationText || "").includes(location);
+    const storedLocation = r.locationText || [r.location?.block, r.location?.floor, r.location?.area].filter(Boolean).join(" · ");
+    const sameLocation = location && normalize(storedLocation).includes(location);
     const score = jaccard * 0.65 + (sameCategory ? .2 : 0) + (sameLocation ? .15 : 0);
     return { report: r, score };
   }).filter(x => x.score >= .38).sort((a, b) => b.score - a.score).slice(0, 3);
