@@ -1,30 +1,207 @@
-# HOSTELPULSE — local campus issue intelligence
+# HOSTELPULSE 🏡
 
-HostelPulse turns unstructured campus/hostel complaints into actionable maintenance tickets. It demonstrates natural-language issue triage, priority suggestions, department routing, action plans, a human-review workflow, and a dashboard.
+### Turning Hostel Complaints into Actionable Campus Intelligence
 
-## Features
-- Student issue submission with optional anonymous reporting
-- Explainable local category, priority, department and action-plan extraction
-- Similar open-report hint based on category and location
-- Admin dashboard, search, status updates and category insights
-- Duplicate detection using local token similarity
-- Recurring complaint and location intelligence
-- Complete status history, department assignment and admin notes
-- Demo reset and browser-only persistence
-- LocalStorage persistence for this prototype
+\<p align="center">   \<strong>A smarter campus. A better tomorrow.\</strong> \</p>
 
-## Run locally
+\<p align="center">   \<a href="[https://hostelpulse-delta.vercel.app/](https://hostelpulse-delta.vercel.app/)">🚀 Live Demo\</a> ·   \<a href="[https://github.com/ud4yn/hostelpulse](https://github.com/ud4yn/hostelpulse)">💻 GitHub Repository\</a> \</p>
+
+---
+
+## 🌟 Overview
+
+Hostel life comes with everyday challenges — water shortages, electrical faults, maintenance delays, sanitation problems, and more.
+
+But when complaints are scattered across conversations and informal reporting channels, important issues can get overlooked.
+
+**HOSTELPULSE** is a campus issue-management platform that transforms unstructured hostel complaints into organized, trackable, and actionable reports.
+
+It combines student-friendly complaint reporting with an administrative dashboard and a lightweight local intelligence engine to help identify priorities, similar complaints, and recurring campus problems.
+
+## ✨ Key Features
+
+### 🧑‍🎓 Student Experience
+
+- **Easy Issue Reporting:** Submit hostel and campus complaints through a simple interface.
+- **Anonymous Reporting:** Report issues without revealing your identity.
+- **Issue Tracking:** Follow complaint status and resolution progress.
+- **Smart Suggestions:** Receive preliminary category and priority recommendations.
+
+### 🛠️ Administrative Dashboard
+
+- **Centralized Management:** View and manage reported complaints.
+- **Status Tracking:** Update complaint status and maintain status history.
+- **Department Assignment:** Route issues to relevant departments.
+- **Administrative Notes:** Record additional information for issue management.
+- **Search & Filtering:** Find reports using relevant filters.
+
+### 🧠 Local Intelligence Engine
+
+- **Automatic Classification:** Extract likely complaint categories from descriptions.
+- **Priority Suggestions:** Recommend preliminary urgency levels.
+- **Department Routing:** Suggest the department responsible for an issue.
+- **Action Plans:** Generate preliminary recommended actions.
+- **Duplicate Detection:** Identify potentially similar complaints using text similarity.
+- **Recurring Issue Intelligence:** Highlight repeated problems and location-based patterns.
+
+### 📊 Insights & Analytics
+
+- Category-wise complaint distribution.
+- Complaint status overview.
+- Recurring issue identification.
+- Location-based complaint patterns.
+
+## 🖥️ Live Demo
+
+**Try HOSTELPULSE:**
+[https://hostelpulse-delta.vercel.app/](https://hostelpulse-delta.vercel.app/)
+
+Explore the student reporting experience and administrative dashboard.
+
+> Note: This is a browser-based prototype. Data is stored locally using LocalStorage, so reports are not automatically shared between different users or devices.
+
+## 🏗️ How It Works
+
+```text
+Student submits a complaint
+          |
+          v
+Local text-analysis engine
+          |
+          v
+Category and priority suggestions
+          |
+          v
+Department and action recommendations
+          |
+          v
+Similarity and duplicate checks
+          |
+          v
+Administrative dashboard
+          |
+          v
+Review, assignment and status tracking
+          |
+          v
+Campus issue insights
+```
+
+## ⚙️ Technology Stack
+
+| Technology   | Purpose                        |
+| ------------ | ------------------------------ |
+| React        | Component-based user interface |
+| JavaScript   | Application logic              |
+| Vite         | Development and build tooling  |
+| CSS          | Responsive styling             |
+| Lucide React | Interface icons                |
+| LocalStorage | Browser-side data persistence  |
+| Git & GitHub | Version control                |
+| Vercel       | Deployment                     |
+
+## 🧠 Intelligence Without Paid APIs
+
+HOSTELPULSE uses a locally implemented, rule-based text-analysis engine.
+
+It analyzes complaint descriptions using keyword-based rules and similarity techniques to generate structured recommendations.
+
+This approach keeps the prototype lightweight and independent of external AI APIs.
+
+The recommendations are preliminary and should always be reviewed by campus staff. They are not generated by a trained machine-learning model.
+
+## 🚀 Getting Started
+
+Want to run HOSTELPULSE locally?
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### Installation
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/ud4yn/hostelpulse.git
+```
+
+**2. Navigate into the project**
+
+```bash
+cd hostelpulse
+```
+
+**3. Install dependencies**
+
 ```bash
 npm install
+```
+
+**4. Start the development server**
+
+```bash
 npm run dev
 ```
-Open the local URL printed by Vite.
 
-## Responsible-use note
-Local heuristic outputs are preliminary recommendations, not validated probabilities or verified facts. Campus staff must validate reports, severity and action plans. Do not submit names, phone numbers or sensitive personal details. Critical or immediate danger should be reported directly to campus emergency/security staff; do not rely on this prototype for emergency response.
+**5. Open the application**
 
-## Tech
-React, Vite, Lucide, browser LocalStorage, weighted local heuristics.
+Visit the local URL displayed in your terminal, usually:
 
-## Demo data
-The initial dashboard contains clearly illustrative sample tickets. New tickets are stored in the browser's LocalStorage. Clear site data to reset the demo.
+```text
+http://localhost:5173
+```
+
+### Production Build
+
+To create an optimized production build:
+
+```bash
+npm run build
+```
+
+To preview the production build:
+
+```bash
+npm run preview
+```
+
+## 🔮 What's Next?
+
+HOSTELPULSE is a working prototype with room to grow.
+
+Our future roadmap includes:
+
+- **Shared Backend:** Introduce a database for persistent, cross-device complaint management.
+- **Real-Time Notifications:** Notify students about complaint updates and resolutions.
+- **Advanced AI & NLP:** Explore more sophisticated language models for improved complaint understanding.
+- **Image-Based Reporting:** Allow students to attach photographs as supporting evidence.
+- **Department Workflows:** Introduce dedicated department accounts and responsibility tracking.
+- **Campus-Wide Analytics:** Identify long-term maintenance patterns and recurring problems.
+- **Mobile Experience:** Make reporting even more accessible through a mobile-first application.
+
+## ⚠️ Limitations & Responsible Use
+
+- This prototype currently uses browser LocalStorage rather than a shared backend.
+- Intelligence outputs are heuristic recommendations, not verified predictions.
+- Sample dashboard tickets may be illustrative demo data.
+- Campus staff should validate complaint details and suggested actions.
+- Do not use HOSTELPULSE as an emergency response system. Immediate danger should be reported directly to campus security or emergency services.
+
+## 🤝 Contributing
+
+Contributions, ideas, and feedback are welcome.
+
+If you find an issue or have an idea for improvement, feel free to open a GitHub issue or submit a pull request.
+
+## 👨‍💻 Built With Purpose
+
+HOSTELPULSE was developed as a hackathon project to explore how technology can improve everyday campus life.
+
+**Because every complaint deserves to be heard, tracked, and acted upon.**
+
+\<p align="center">
+&#x20; \<strong>HOSTELPULSE — A Smarter Campus, A Better Tomorrow.\</strong>
+\</p>
